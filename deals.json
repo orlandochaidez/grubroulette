@@ -1,11 +1,75 @@
-{"date":"2026-12-07","deals":[
-{"chain":"El Pollo Loco","chainKey":"elpollo","text":"$5 off $20 order — 12 Days of Pollo, today only","appOnly":true,"ends":"Dec 7"},
-{"chain":"Popeyes","chainKey":"popeyes","text":"Free 6pc wings with $10+ online/app order — Mondays","appOnly":true,"ends":"Jan 4"},
-{"chain":"Domino's","chainKey":"dominos","text":"50% off all menu-priced pizzas online/app","appOnly":false,"ends":"Dec 9"},
-{"chain":"Taco Bell","chainKey":"tacobell","text":"2 Double Dipping Burritos (steak or chicken) for $5.99","appOnly":false,"ends":"limited"},
-{"chain":"Carl's Jr.","chainKey":"carlsjr","text":"Buy Hand-Breaded Chicken Sandwich, get 2nd for $2 — My Rewards","appOnly":true,"ends":"limited"},
-{"chain":"Habit Burger","chainKey":null,"text":"Free Teriyaki Char with $8+ order — rewards","appOnly":true,"ends":"Dec 8"},
-{"chain":"Long John Silver's","chainKey":null,"text":"Two meals for $11.99 — Mondays, online (cod excluded)","appOnly":false,"ends":"Mondays"},
-{"chain":"McDonald's","chainKey":"mcdonalds","text":"Free medium fries with $1+ purchase, once a week — app","appOnly":true,"ends":"Dec 31"},
-{"chain":"Dave's Hot Chicken","chainKey":null,"text":"App deals: $1 drink / $3 fries / $5 6pc Bites (1 per order)","appOnly":true,"ends":"limited"}
-]}
+{
+ "date": "2026-12-08",
+ "deals": [
+  {
+   "chain": "Domino's",
+   "chainKey": "dominos",
+   "text": "50% off all menu-priced pizzas, online/app",
+   "appOnly": false,
+   "ends": "Dec 9"
+  },
+  {
+   "chain": "El Pollo Loco",
+   "chainKey": "elpollo",
+   "text": "3 a la carte tacos for $6 \u2014 today only, Loco Rewards",
+   "appOnly": true,
+   "ends": "Dec 8"
+  },
+  {
+   "chain": "Habit Burger",
+   "chainKey": null,
+   "text": "Free Teriyaki Char with $8+ order \u2014 last day",
+   "appOnly": true,
+   "ends": "Dec 8"
+  },
+  {
+   "chain": "Del Taco",
+   "chainKey": "deltaco",
+   "text": "3 tacos for $2.49, 3\u201311pm Tuesdays",
+   "appOnly": false,
+   "ends": "Tuesdays"
+  },
+  {
+   "chain": "Jack in the Box",
+   "chainKey": "jackinthebox",
+   "text": "2 free tacos with any purchase, Jack Pack Tuesdays",
+   "appOnly": true,
+   "ends": "Tuesdays"
+  },
+  {
+   "chain": "Pizza Hut",
+   "chainKey": "pizzahut",
+   "text": "$3 Personal Pan Pizza Tuesdays, order online",
+   "appOnly": false,
+   "ends": "Tuesdays"
+  },
+  {
+   "chain": "KFC",
+   "chainKey": "kfc",
+   "text": "$10 8-pc drums & thighs bucket Tuesdays, app/online",
+   "appOnly": true,
+   "ends": "Tuesdays"
+  },
+  {
+   "chain": "Buffalo Wild Wings",
+   "chainKey": null,
+   "text": "BOGO traditional wings Tuesdays, rewards",
+   "appOnly": true,
+   "ends": "Tuesdays"
+  },
+  {
+   "chain": "Wingstop",
+   "chainKey": "wingstop",
+   "text": "70\u00a2 boneless wings Tuesdays",
+   "appOnly": false,
+   "ends": "Tuesdays"
+  },
+  {
+   "chain": "Sonic",
+   "chainKey": "sonic",
+   "text": "Half-price cheeseburgers after 5pm Tuesdays",
+   "appOnly": true,
+   "ends": "Dec 31"
+  }
+ ]
+}
