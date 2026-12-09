@@ -1,73 +1,73 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "deals": [
   {
    "chain": "Domino's",
    "chainKey": "dominos",
-   "text": "50% off all menu-priced pizzas, online/app",
+   "text": "50% off all menu-priced pizzas, online/app \u2014 last day",
    "appOnly": false,
+   "ends": "Dec 9"
+  },
+  {
+   "chain": "Taco Bell",
+   "chainKey": "tacobell",
+   "text": "$3 Naked Chicken Chalupa + medium drink, app/online",
+   "appOnly": true,
    "ends": "Dec 9"
   },
   {
    "chain": "El Pollo Loco",
    "chainKey": "elpollo",
-   "text": "3 a la carte tacos for $6 \u2014 today only, Loco Rewards",
+   "text": "Free sweet treat (churros/Chata/flan) with $15 purchase, Loco Rewards \u2014 today only",
    "appOnly": true,
-   "ends": "Dec 8"
+   "ends": "Dec 9"
   },
   {
-   "chain": "Habit Burger",
+   "chain": "Burger King",
+   "chainKey": "burgerking",
+   "text": "$3.98 Whopper Wednesdays, BK app/bk.com",
+   "appOnly": true,
+   "ends": "Wednesdays"
+  },
+  {
+   "chain": "Wendy's",
+   "chainKey": "wendys",
+   "text": "Free 6-pc nuggets with $5+ app purchase Wednesdays",
+   "appOnly": true,
+   "ends": "Wednesdays"
+  },
+  {
+   "chain": "Wienerschnitzel",
    "chainKey": null,
-   "text": "Free Teriyaki Char with $8+ order \u2014 last day",
-   "appOnly": true,
-   "ends": "Dec 8"
-  },
-  {
-   "chain": "Del Taco",
-   "chainKey": "deltaco",
-   "text": "3 tacos for $2.49, 3\u201311pm Tuesdays",
+   "text": "4 chili dogs for $4 Wednesdays",
    "appOnly": false,
-   "ends": "Tuesdays"
-  },
-  {
-   "chain": "Jack in the Box",
-   "chainKey": "jackinthebox",
-   "text": "2 free tacos with any purchase, Jack Pack Tuesdays",
-   "appOnly": true,
-   "ends": "Tuesdays"
+   "ends": "Wednesdays"
   },
   {
    "chain": "Pizza Hut",
    "chainKey": "pizzahut",
-   "text": "$3 Personal Pan Pizza Tuesdays, order online",
+   "text": "BOGO boneless wings Wednesdays, code BOGOWINGS",
    "appOnly": false,
-   "ends": "Tuesdays"
+   "ends": "Wednesdays"
   },
   {
-   "chain": "KFC",
-   "chainKey": "kfc",
-   "text": "$10 8-pc drums & thighs bucket Tuesdays, app/online",
+   "chain": "Del Taco",
+   "chainKey": "deltaco",
+   "text": "Wednesday Hookup: free quesadilla/fries with $5 or BOGO bean & cheese burrito, app",
    "appOnly": true,
-   "ends": "Tuesdays"
+   "ends": "Wednesdays"
   },
   {
-   "chain": "Buffalo Wild Wings",
-   "chainKey": null,
-   "text": "BOGO traditional wings Tuesdays, rewards",
+   "chain": "McDonald's",
+   "chainKey": "mcdonalds",
+   "text": "Free medium fries with $1+ app purchase, once/week",
    "appOnly": true,
-   "ends": "Tuesdays"
+   "ends": "Dec 31"
   },
   {
-   "chain": "Wingstop",
-   "chainKey": "wingstop",
-   "text": "70\u00a2 boneless wings Tuesdays",
-   "appOnly": false,
-   "ends": "Tuesdays"
-  },
-  {
-   "chain": "Sonic",
-   "chainKey": "sonic",
-   "text": "Half-price cheeseburgers after 5pm Tuesdays",
+   "chain": "Subway",
+   "chainKey": "subway",
+   "text": "2 Footlongs for $12.99, code FL1299 app/online",
    "appOnly": true,
    "ends": "Dec 31"
   }
