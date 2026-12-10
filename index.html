@@ -430,6 +430,7 @@
   <div id="dealsDate" style="font-size:12.5px; color:var(--muted); margin-top:8px;"></div>
   <div id="dealsList"><p id="dealsLoading" style="color:var(--muted); font-size:14px;">Loading today's drop…</p></div>
   <div id="dealsFoot" style="font-size:11.5px; color:var(--muted); margin-top:16px; line-height:1.5;">Every deal is verified for a Bakersfield location in the morning drop. Tap <b>Roll this</b> and What To Eat? builds you a combo from that chain on the spot.</div>
+  <a id="dealsPageLink" href="https://orlandochaidez.com/fast-food-deals/" style="display:block; margin-top:14px; font-size:13px; font-weight:700; color:var(--acc); text-decoration:none;">Open standalone deals page →</a>
 </aside>
 <div id="mapOverlay"></div>
 <aside id="mapPanel">
@@ -1293,6 +1294,7 @@ en:{
   endsLabel:"Ends ",
   rollThis:"Roll this",
   dealsFoot:"Every deal is verified for a Bakersfield location in the morning drop. Tap Roll this and What To Eat? builds you a combo from that chain on the spot.",
+  dealsPageLink:"Open standalone deals page →",
   mapBtn:"📍 Map",
   mapDirections:"Directions",
   mapOpenGoogle:"Open in Google Maps",
@@ -1414,6 +1416,7 @@ es:{
   endsLabel:"Termina ",
   rollThis:"¡Gíralo!",
   dealsFoot:"Cada oferta se verifica en una ubicación de Bakersfield en la publicación de la mañana. Toca ¡Gíralo! y ¿Qué Comer? te arma un combo de esa cadena al momento.",
+  dealsPageLink:"Abrir página de ofertas →",
   mapBtn:"📍 Mapa",
   mapDirections:"Cómo llegar",
   mapOpenGoogle:"Abrir en Google Maps",
@@ -69204,7 +69207,7 @@ function applyLang(){
   const calAny=$("calRow").querySelector('.chip[data-v="any"]'); if(calAny) calAny.textContent=t("anyChip");
   const calLight=$("calRow").querySelector('.chip[data-v="light"]'); if(calLight) calLight.textContent=t("calLight");
   $("catRow").querySelectorAll(".chip").forEach(ch=>{ ch.textContent=catLabel(ch.dataset.v); });
-  S("dealsTitle", t("todaysDeals")); S("dealsFoot", t("dealsFoot"));
+  S("dealsTitle", t("todaysDeals")); S("dealsFoot", t("dealsFoot")); S("dealsPageLink", t("dealsPageLink"));
   const dl=$("dealsLoading"); if(dl) dl.textContent=t("dealsLoading");
   S("wdSmall", t("wdSmall")); S("wdBold", t("wdBold"));
   $("whatdoLink").setAttribute("aria-label", t("wdAria"));
