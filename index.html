@@ -68868,8 +68868,9 @@ async function loadDeals(){
     const today=new Date(); const iso=today.getFullYear()+"-"+String(today.getMonth()+1).padStart(2,"0")+"-"+String(today.getDate()).padStart(2,"0");
     const d=new Date(data.date+"T12:00:00");
     dateEl.textContent=t("dropPrefix")+d.toLocaleDateString(LANG==="es"?"es-MX":"en-US",{weekday:"long", month:"long", day:"numeric"})+(data.date!==iso?t("dropStale"):"");
-    if(!data.deals || !data.deals.length){ list.innerHTML='<p style="color:var(--muted); font-size:14px;">'+t("dealsEmpty")+'</p>'; return; }
-    list.innerHTML=data.deals.map(deal=>{
+    const bakoDeals=(data.deals||[]).filter(deal=>deal.scope!=="nationwide"); // panel is Bakersfield-only; nationwide deals live on the standalone page
+    if(!bakoDeals.length){ list.innerHTML='<p style="color:var(--muted); font-size:14px;">'+t("dealsEmpty")+'</p>'; return; }
+    list.innerHTML=bakoDeals.map(deal=>{
       const canRoll=deal.chainKey && chainObj(deal.chainKey);
       return '<div class="deal"><b>'+deal.chain+'</b><p>'+deal.text+'</p><div class="meta">'
         +(deal.appOnly?'<span class="pill app">'+t("appOnly")+'</span>':"")
