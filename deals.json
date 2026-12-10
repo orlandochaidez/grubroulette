@@ -1,75 +1,109 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "deals": [
   {
-   "chain": "Domino's",
-   "chainKey": "dominos",
-   "text": "50% off all menu-priced pizzas, online/app \u2014 last day",
+   "chain": "Buffalo Wild Wings",
+   "chainKey": null,
+   "text": "BOGO free boneless wings Thursdays, web/app takeout/delivery or dine-in",
    "appOnly": false,
-   "ends": "Dec 9"
+   "ends": "Thursdays",
+   "scope": "bakersfield"
   },
   {
-   "chain": "Taco Bell",
-   "chainKey": "tacobell",
-   "text": "$3 Naked Chicken Chalupa + medium drink, app/online",
+   "chain": "Jack in the Box",
+   "chainKey": "jackinthebox",
+   "text": "Free Jumbo Jack Cheeseburger with $5+ app order, Jack Pack",
    "appOnly": true,
-   "ends": "Dec 9"
+   "ends": "Dec 11",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Habit Burger & Grill",
+   "chainKey": null,
+   "text": "Free Double Char with $8+ order, Rewards members",
+   "appOnly": true,
+   "ends": "Limited time",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Checkers & Rally's",
+   "chainKey": null,
+   "text": "BOGO any sandwich welcome reward for new Rewards members (Rally's Calloway)",
+   "appOnly": true,
+   "ends": "Dec 24",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Freddy's",
+   "chainKey": null,
+   "text": "BOGO free Chocolate Chip Custard Cookies \u2014 last day",
+   "appOnly": false,
+   "ends": "Dec 10",
+   "scope": "bakersfield"
   },
   {
    "chain": "El Pollo Loco",
    "chainKey": "elpollo",
-   "text": "Free sweet treat (churros/Chata/flan) with $15 purchase, Loco Rewards \u2014 today only",
+   "text": "$10 Double Chicken Tostada, Loco Rewards \u2014 today only",
    "appOnly": true,
-   "ends": "Dec 9"
-  },
-  {
-   "chain": "Burger King",
-   "chainKey": "burgerking",
-   "text": "$3.98 Whopper Wednesdays, BK app/bk.com",
-   "appOnly": true,
-   "ends": "Wednesdays"
-  },
-  {
-   "chain": "Wendy's",
-   "chainKey": "wendys",
-   "text": "Free 6-pc nuggets with $5+ app purchase Wednesdays",
-   "appOnly": true,
-   "ends": "Wednesdays"
-  },
-  {
-   "chain": "Wienerschnitzel",
-   "chainKey": null,
-   "text": "4 chili dogs for $4 Wednesdays",
-   "appOnly": false,
-   "ends": "Wednesdays"
-  },
-  {
-   "chain": "Pizza Hut",
-   "chainKey": "pizzahut",
-   "text": "BOGO boneless wings Wednesdays, code BOGOWINGS",
-   "appOnly": false,
-   "ends": "Wednesdays"
+   "ends": "Dec 10",
+   "scope": "bakersfield"
   },
   {
    "chain": "Del Taco",
    "chainKey": "deltaco",
-   "text": "Wednesday Hookup: free quesadilla/fries with $5 or BOGO bean & cheese burrito, app",
-   "appOnly": true,
-   "ends": "Wednesdays"
+   "text": "Thursday Taco Night: 3 Grilled Chicken Tacos for $3.59",
+   "appOnly": false,
+   "ends": "Thursdays",
+   "scope": "bakersfield"
   },
   {
-   "chain": "McDonald's",
-   "chainKey": "mcdonalds",
-   "text": "Free medium fries with $1+ app purchase, once/week",
+   "chain": "Burger King",
+   "chainKey": "burgerking",
+   "text": "BOGO Original Chicken Sandwich, Royal Perks app/bk.com",
    "appOnly": true,
-   "ends": "Dec 31"
+   "ends": "Limited time",
+   "scope": "bakersfield"
   },
   {
-   "chain": "Subway",
-   "chainKey": "subway",
-   "text": "2 Footlongs for $12.99, code FL1299 app/online",
+   "chain": "Papa John's",
+   "chainKey": null,
+   "text": "12 Days of Deals: new Papa Rewards offer daily; 30% off lunch til 2pm code LUNCH30",
    "appOnly": true,
-   "ends": "Dec 31"
+   "ends": "Dec 18",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Wendy's",
+   "chainKey": "wendys",
+   "text": "2 for $3 Breakfast Biggie Bundles, mix & match",
+   "appOnly": false,
+   "ends": "Limited time",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Shake Shack",
+   "chainKey": null,
+   "text": "Free Chicken Shack with $10+ order, code OURTREAT app/kiosk/web",
+   "appOnly": true,
+   "ends": "Dec 14",
+   "scope": "nationwide"
+  },
+  {
+   "chain": "White Castle",
+   "chainKey": null,
+   "text": "BOGO any Slider, Rewards members",
+   "appOnly": true,
+   "ends": "Dec 15",
+   "scope": "nationwide"
+  },
+  {
+   "chain": "Whataburger",
+   "chainKey": null,
+   "text": "Free medium fries, Rewards members, no purchase necessary",
+   "appOnly": true,
+   "ends": "Dec 11",
+   "scope": "nationwide"
   }
  ]
 }
