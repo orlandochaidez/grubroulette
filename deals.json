@@ -1,100 +1,100 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-13",
  "deals": [
   {
-   "chain": "Teriyaki Madness",
-   "chainKey": null,
-   "text": "BOGO free Chicken Teriyaki Bowl with regular/large bowl, Mad Rewards \u2014 today only",
+   "chain": "El Pollo Loco",
+   "chainKey": "elpollo",
+   "text": "BOGO free Tostada, or $30 16pc Leg & Thigh / $33 Mixed Family Meal, Loco Rewards \u2014 today only",
    "appOnly": true,
-   "ends": "Dec 11",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Jack in the Box",
-   "chainKey": "jackinthebox",
-   "text": "Free Jumbo Jack Cheeseburger with $5+ app order, Jack Pack \u2014 last day",
-   "appOnly": true,
-   "ends": "Dec 11",
+   "ends": "Dec 13",
    "scope": "bakersfield"
   },
   {
    "chain": "Arby's",
    "chainKey": null,
-   "text": "BOGO free sandwiches, Rewards members in app (excl. Cheesesteak/LTO)",
+   "text": "BOGO free sandwich, Rewards in app (excl. Cheesesteak/LTO) \u2014 last day",
    "appOnly": true,
    "ends": "Dec 13",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Dunkin'",
-   "chainKey": null,
-   "text": "Free Classic Donut with any drink purchase, Rewards \u2014 today only",
-   "appOnly": true,
-   "ends": "Dec 11",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "El Pollo Loco",
-   "chainKey": "elpollo",
-   "text": "$9 Double Chicken Bowl, Loco Rewards \u2014 today only",
-   "appOnly": true,
-   "ends": "Dec 11",
    "scope": "bakersfield"
   },
   {
    "chain": "Domino's",
    "chainKey": "dominos",
-   "text": "35% off menu-priced order paying with Apple Pay, code APPLEPAY",
+   "text": "35% off menu-priced order paying with Apple Pay, code APPLEPAY \u2014 last day",
    "appOnly": true,
    "ends": "Dec 13",
    "scope": "bakersfield"
   },
   {
-   "chain": "Sbarro",
-   "chainKey": null,
-   "text": "$14 XL 17-inch cheese/pepperoni pizza, code FRIDAY online/app",
-   "appOnly": true,
-   "ends": "Fridays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Dickey's Barbecue Pit",
-   "chainKey": null,
-   "text": "BOGO free Pit-Smoked Loaded Baked Potato, code FRIDAY",
+   "chain": "Wingstop",
+   "chainKey": "wingstop",
+   "text": "30 classic/boneless wings for $30, up to 3 flavors \u2014 Sundays",
    "appOnly": false,
-   "ends": "Fridays",
+   "ends": "Sundays",
    "scope": "bakersfield"
   },
   {
-   "chain": "Checkers & Rally's",
+   "chain": "Applebee's",
    "chainKey": null,
-   "text": "Cha-Ching Menu: 7 items under $2 (Smokehouse Cheddar Burger, 8pc Chicken Bites + more) at Rally's Calloway",
+   "text": "6 free Boneless Wings with $15+ online order, NFL Wing Ticket code drops Sundays",
+   "appOnly": true,
+   "ends": "Jan 10",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "McDonald's",
+   "chainKey": "mcdonalds",
+   "text": "$2 breakfast sandwich once a week, Rewards in app",
+   "appOnly": true,
+   "ends": "Dec 31",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Taco Bell",
+   "chainKey": "tacobell",
+   "text": "$6.29 Build Your Own Luxe Cravings Box (specialty + taco/burrito + side + drink)",
    "appOnly": false,
    "ends": "Limited time",
    "scope": "bakersfield"
   },
   {
-   "chain": "Krispy Kreme",
+   "chain": "Checkers & Rally's",
    "chainKey": null,
-   "text": "Heads-up Sat: buy any dozen, get Original Glazed dozen for $1 (Day of the Dozens)",
+   "text": "$1 classic wings any flavor (5/$5, 10/$10, 20/$20) at Rally's Calloway",
    "appOnly": false,
-   "ends": "Dec 12",
+   "ends": "Limited time",
    "scope": "bakersfield"
   },
   {
-   "chain": "7 Brew",
+   "chain": "Yoshinoya",
    "chainKey": null,
-   "text": "BOGO free 7 Brew Energy drink \u2014 today only",
-   "appOnly": false,
-   "ends": "Dec 11",
+   "text": "12 Days of Delight: new Rewards deal daily in app (started Dec 12, $6 Regular Bowl)",
+   "appOnly": true,
+   "ends": "Dec 23",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Shake Shack",
+   "chainKey": null,
+   "text": "Free Chicken Shack with $10+ purchase, code CHICKENSUNDAY \u2014 Sundays",
+   "appOnly": true,
+   "ends": "Dec 27",
    "scope": "nationwide"
   },
   {
-   "chain": "Whataburger",
+   "chain": "Hardee's",
    "chainKey": null,
-   "text": "Free medium fries, Rewards members, no purchase necessary \u2014 last day",
+   "text": "Free Sausage Biscuit with $1+ purchase, My Rewards \u2014 today, 12 Days kickoff",
    "appOnly": true,
-   "ends": "Dec 11",
+   "ends": "Dec 13",
+   "scope": "nationwide"
+  },
+  {
+   "chain": "White Castle",
+   "chainKey": null,
+   "text": "BOGO free slider, Rewards \u2014 ends soon",
+   "appOnly": true,
+   "ends": "Dec 15",
    "scope": "nationwide"
   }
  ]
