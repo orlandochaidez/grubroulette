@@ -1,98 +1,114 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "deals": [
   {
-   "chain": "El Pollo Loco",
-   "chainKey": "elpollo",
-   "text": "BOGO free Tostada, or $30 16pc Leg & Thigh / $33 Mixed Family Meal, Loco Rewards \u2014 today only",
-   "appOnly": true,
-   "ends": "Dec 13",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Arby's",
+   "chain": "Black Angus Steakhouse",
    "chainKey": null,
-   "text": "BOGO free sandwich, Rewards in app (excl. Cheesesteak/LTO) \u2014 last day",
-   "appOnly": true,
-   "ends": "Dec 13",
+   "text": "BOGO free select entree (Top Sirloin, Grilled Shrimp, or Chicken & Ribs), code BOGOMIX online/app or mention in store",
+   "appOnly": false,
+   "ends": "Dec 15",
    "scope": "bakersfield"
   },
   {
-   "chain": "Domino's",
-   "chainKey": "dominos",
-   "text": "35% off menu-priced order paying with Apple Pay, code APPLEPAY \u2014 last day",
+   "chain": "Popeyes",
+   "chainKey": "popeyes",
+   "text": "Free 6pc wings with $10+ digital order \u2014 Mondays",
    "appOnly": true,
-   "ends": "Dec 13",
+   "ends": "Jan 4",
    "scope": "bakersfield"
   },
   {
    "chain": "Wingstop",
    "chainKey": "wingstop",
-   "text": "30 classic/boneless wings for $30, up to 3 flavors \u2014 Sundays",
-   "appOnly": false,
-   "ends": "Sundays",
+   "text": "70\u00a2 boneless wings by the piece \u2014 Mon/Tue, Club Wingstop",
+   "appOnly": true,
+   "ends": "Mondays",
    "scope": "bakersfield"
   },
   {
-   "chain": "Applebee's",
+   "chain": "Jerry's Pizza & Pub",
    "chainKey": null,
-   "text": "6 free Boneless Wings with $15+ online order, NFL Wing Ticket code drops Sundays",
-   "appOnly": true,
-   "ends": "Jan 10",
+   "text": "2 large pizzas, 2 toppings each for $22 \u2014 Mondays, 1817 Chester Ave",
+   "appOnly": false,
+   "ends": "Mondays",
    "scope": "bakersfield"
   },
   {
-   "chain": "McDonald's",
-   "chainKey": "mcdonalds",
-   "text": "$2 breakfast sandwich once a week, Rewards in app",
-   "appOnly": true,
-   "ends": "Dec 31",
+   "chain": "Taco La Villa",
+   "chainKey": null,
+   "text": "$2 bean burritos \u2014 Mondays, 810 Chester Ave",
+   "appOnly": false,
+   "ends": "Mondays",
    "scope": "bakersfield"
   },
   {
    "chain": "Taco Bell",
    "chainKey": "tacobell",
-   "text": "$6.29 Build Your Own Luxe Cravings Box (specialty + taco/burrito + side + drink)",
-   "appOnly": false,
-   "ends": "Limited time",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Checkers & Rally's",
-   "chainKey": null,
-   "text": "$1 classic wings any flavor (5/$5, 10/$10, 20/$20) at Rally's Calloway",
-   "appOnly": false,
-   "ends": "Limited time",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Yoshinoya",
-   "chainKey": null,
-   "text": "12 Days of Delight: new Rewards deal daily in app (started Dec 12, $6 Regular Bowl)",
+   "text": "Free Quesarito reward: tap Start in Rewards, order $5+ in app paying with Venmo",
    "appOnly": true,
-   "ends": "Dec 23",
+   "ends": "Jan 6",
    "scope": "bakersfield"
+  },
+  {
+   "chain": "Long John Silver's",
+   "chainKey": null,
+   "text": "2 meals for $11.99 online/app, code MONDAY \u2014 Mondays",
+   "appOnly": true,
+   "ends": "Mondays",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "KFC",
+   "chainKey": "kfc",
+   "text": "$10 bucket of 24 nuggets + 4 sauces \u2014 Monday Bucket of the Day",
+   "appOnly": false,
+   "ends": "Mondays",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Arby's",
+   "chainKey": null,
+   "text": "Free 4pc Mozzarella Sticks with $1+ purchase, Rewards \u2014 ends tomorrow",
+   "appOnly": true,
+   "ends": "Dec 15",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Chronic Tacos",
+   "chainKey": null,
+   "text": "BOGO free burrito, Loyalty members in app",
+   "appOnly": true,
+   "ends": "Dec 18",
+   "scope": "nationwide"
   },
   {
    "chain": "Shake Shack",
    "chainKey": null,
-   "text": "Free Chicken Shack with $10+ purchase, code CHICKENSUNDAY \u2014 Sundays",
+   "text": "Free Chicken Shack with $10+ purchase, code OURTREAT \u2014 today",
    "appOnly": true,
-   "ends": "Dec 27",
+   "ends": "Dec 14",
    "scope": "nationwide"
   },
   {
    "chain": "Hardee's",
    "chainKey": null,
-   "text": "Free Sausage Biscuit with $1+ purchase, My Rewards \u2014 today, 12 Days kickoff",
+   "text": "BOGO free Biscuit 'N' Gravy, 12 Days of Savings \u2014 today",
+   "appOnly": false,
+   "ends": "Dec 14",
+   "scope": "nationwide"
+  },
+  {
+   "chain": "Cicis Pizza",
+   "chainKey": null,
+   "text": "$5.99 adult pizza buffet (reg. $9.99), Rewards in app \u2014 Mondays",
    "appOnly": true,
-   "ends": "Dec 13",
+   "ends": "Dec 30",
    "scope": "nationwide"
   },
   {
    "chain": "White Castle",
    "chainKey": null,
-   "text": "BOGO free slider, Rewards \u2014 ends soon",
+   "text": "BOGO free slider, Craver Nation Rewards \u2014 ends tomorrow",
    "appOnly": true,
    "ends": "Dec 15",
    "scope": "nationwide"
