@@ -1,108 +1,108 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "deals": [
-  {
-   "chain": "Black Angus Steakhouse",
-   "chainKey": null,
-   "text": "BOGO free select entree (Top Sirloin, Grilled Shrimp, or Chicken & Ribs), code BOGOMIX online/app or mention in store \u2014 ends today",
-   "appOnly": false,
-   "ends": "Dec 15",
-   "scope": "bakersfield"
-  },
   {
    "chain": "Habit Burger & Grill",
    "chainKey": null,
-   "text": "Free Double Char with $8+ order, MyHabit Rewards online/app \u2014 today only",
+   "text": "BOGO free Charburger, MyHabit members online/app/kiosk — Dec 16-22",
    "appOnly": true,
-   "ends": "Dec 15",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Arby's",
-   "chainKey": null,
-   "text": "Free 4pc Mozzarella Sticks with $1+ purchase, Rewards \u2014 ends today",
-   "appOnly": true,
-   "ends": "Dec 15",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Buffalo Wild Wings",
-   "chainKey": null,
-   "text": "BOGO free traditional wings (6/10/15pc) \u2014 Tuesdays, dine-in",
-   "appOnly": false,
-   "ends": "Tuesdays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Wingstop",
-   "chainKey": "wingstop",
-   "text": "70\u00a2 boneless wings by the piece \u2014 Tuesdays",
-   "appOnly": true,
-   "ends": "Tuesdays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "KFC",
-   "chainKey": "kfc",
-   "text": "$10 bucket, 8pc drums & thighs \u2014 Tuesdays",
-   "appOnly": false,
-   "ends": "Tuesdays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Pizza Hut",
-   "chainKey": "pizzahut",
-   "text": "$3 personal pan pizza \u2014 Tuesdays",
-   "appOnly": false,
-   "ends": "Tuesdays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Del Taco",
-   "chainKey": "deltaco",
-   "text": "3 snack tacos for $2.49 \u2014 Tuesdays",
-   "appOnly": false,
-   "ends": "Tuesdays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Sonic",
-   "chainKey": "sonic",
-   "text": "Half-price cheeseburgers after 5pm, rewards online/app \u2014 Tuesdays",
-   "appOnly": true,
-   "ends": "Dec 31",
+   "ends": "Dec 22",
    "scope": "bakersfield"
   },
   {
    "chain": "Carl's Jr.",
    "chainKey": "carlsjr",
-   "text": "20% off purchase, My Rewards 12 Days of Crave \u2014 today only",
+   "text": "Free large fries + drink with any entree, My Rewards 12 Days of Crave — today only",
    "appOnly": true,
-   "ends": "Dec 15",
+   "ends": "Dec 16",
    "scope": "bakersfield"
   },
   {
-   "chain": "Taco Cabana",
-   "chainKey": null,
-   "text": "BOGO free Taco Plate, MY TC! Rewards online/app \u2014 today only",
+   "chain": "Del Taco",
+   "chainKey": "deltaco",
+   "text": "Free Fish Taco with $5+ purchase (or $1 Grilled Chicken Taco), app — Wednesdays",
    "appOnly": true,
-   "ends": "Dec 15",
-   "scope": "nationwide"
+   "ends": "Wednesdays",
+   "scope": "bakersfield"
   },
   {
-   "chain": "Bertucci's",
+   "chain": "Jimmy John's",
    "chainKey": null,
-   "text": "BOGO free pizza, code 2FORTUESDAY \u2014 Tuesdays",
+   "text": "Buy sandwich/wrap, get 2nd 50% off, JJ Rewards code BOGOHOHOHO — ends Dec 18",
+   "appOnly": true,
+   "ends": "Dec 18",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Pizza Hut",
+   "chainKey": "pizzahut",
+   "text": "BOGO boneless wings, online/app — Wednesdays",
+   "appOnly": true,
+   "ends": "Wednesdays",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Wienerschnitzel",
+   "chainKey": null,
+   "text": "4 chili dogs for $4 — Wiener Wednesdays",
    "appOnly": false,
-   "ends": "Tuesdays",
+   "ends": "Wednesdays",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Wendy's",
+   "chainKey": "wendys",
+   "text": "Free 6pc nuggets with $5+ mobile app purchase — Wednesdays",
+   "appOnly": true,
+   "ends": "Wednesdays",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Dunkin'",
+   "chainKey": null,
+   "text": "Free medium hot/iced coffee with qualifying purchase, select Rewards — Wednesdays thru Dec 23",
+   "appOnly": true,
+   "ends": "Dec 23",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Subway",
+   "chainKey": "subway",
+   "text": "Buy Footlong, get 2nd 50% off after 4pm weekdays, Rewards — thru Jan 4",
+   "appOnly": true,
+   "ends": "Jan 4",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "The BLVD",
+   "chainKey": null,
+   "text": "Buy wings, get 2nd order 1/2 off + 1/2 off arcade, dine-in (3200 Buck Owens Blvd) — Wednesdays",
+   "appOnly": false,
+   "ends": "Wednesdays",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Shake Shack",
+   "chainKey": null,
+   "text": "BOGO free Single ShackBurger, code OURTREAT app/web/kiosk — Dec 15-21",
+   "appOnly": true,
+   "ends": "Dec 21",
    "scope": "nationwide"
   },
   {
    "chain": "White Castle",
    "chainKey": null,
-   "text": "BOGO free slider, Craver Nation Rewards \u2014 ends today",
+   "text": "Free small side, Craver Nation Rewards — Wednesdays",
    "appOnly": true,
-   "ends": "Dec 15",
+   "ends": "Wednesdays",
+   "scope": "nationwide"
+  },
+  {
+   "chain": "Chronic Tacos",
+   "chainKey": null,
+   "text": "BOGO free burrito, Loyalty app only — ends Dec 18",
+   "appOnly": true,
+   "ends": "Dec 18",
    "scope": "nationwide"
   }
  ]
