@@ -1,18 +1,109 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-20",
  "deals": [
-  {"chain":"Krispy Kreme","chainKey":null,"text":"Free Original Glazed or Classic Ring doughnut if you wear a holiday sweater, no purchase needed — today only","appOnly":false,"ends":"Dec 18","scope":"bakersfield"},
-  {"chain":"Arby's","chainKey":null,"text":"BOGO free sandwich, Rewards in app — thru Dec 20","appOnly":true,"ends":"Dec 20","scope":"bakersfield"},
-  {"chain":"Habit Burger & Grill","chainKey":null,"text":"BOGO free Charburger, MyHabit online/app — Dec 16-22","appOnly":true,"ends":"Dec 22","scope":"bakersfield"},
-  {"chain":"Popeyes","chainKey":"popeyes","text":"12 wings or 12 tenders for $12, Rewards app/web — thru Dec 21","appOnly":true,"ends":"Dec 21","scope":"bakersfield"},
-  {"chain":"Carl's Jr.","chainKey":"carlsjr","text":"30% off your order in app, My Rewards 12 Days of Crave — today only","appOnly":true,"ends":"Dec 18","scope":"bakersfield"},
-  {"chain":"Dickey's Barbecue Pit","chainKey":null,"text":"BOGO free Loaded Baked Potato, code FRIDAY — Fridays","appOnly":false,"ends":"Fridays","scope":"bakersfield"},
-  {"chain":"Wendy's","chainKey":"wendys","text":"Fryday: free any-size fries with $5+ purchase, app — Fridays","appOnly":true,"ends":"Fridays","scope":"bakersfield"},
-  {"chain":"Sbarro","chainKey":null,"text":"17-inch XL pepperoni or cheese pizza $14, code FRIDAY online/app — Fridays","appOnly":true,"ends":"Fridays","scope":"bakersfield"},
-  {"chain":"Del Taco","chainKey":"deltaco","text":"$5 Epic Burrito, Del Yeah! Rewards app — thru Dec 19","appOnly":true,"ends":"Dec 19","scope":"bakersfield"},
-  {"chain":"Jimmy John's","chainKey":null,"text":"Buy sandwich/wrap, get 2nd 50% off, JJ Rewards code BOGOHOHOHO — ends today","appOnly":true,"ends":"Dec 18","scope":"bakersfield"},
-  {"chain":"Chronic Tacos","chainKey":null,"text":"BOGO free burrito, Loyalty app only — ends today","appOnly":true,"ends":"Dec 18","scope":"nationwide"},
-  {"chain":"Shake Shack","chainKey":null,"text":"BOGO free Single ShackBurger, code OURTREAT app/web/kiosk — Dec 15-21","appOnly":true,"ends":"Dec 21","scope":"nationwide"},
-  {"chain":"White Castle","chainKey":null,"text":"BOGO Cheese Slider, code BOGOCHEESE — thru Dec 31","appOnly":true,"ends":"Dec 31","scope":"nationwide"}
+  {
+   "chain": "Burger King",
+   "chainKey": "burgerking",
+   "text": "Free Cheeseburger with $5+ purchase, Royal Perks app/bk.com \u2014 today only (Winter Whopper-land)",
+   "appOnly": true,
+   "ends": "Dec 20",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Arby's",
+   "chainKey": null,
+   "text": "BOGO free sandwich, Rewards in app \u2014 last day today",
+   "appOnly": true,
+   "ends": "Dec 20",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Carl's Jr.",
+   "chainKey": "carlsjr",
+   "text": "Free larger fry or onion rings with any purchase, My Rewards 12 Days of Crave \u2014 today only",
+   "appOnly": true,
+   "ends": "Dec 20",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "KFC",
+   "chainKey": "kfc",
+   "text": "BOGO free Famous Bowl combo (also Mac & Cheese Bowl combo), Rewards app/KFC.com",
+   "appOnly": true,
+   "ends": "Limited time",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Habit Burger & Grill",
+   "chainKey": null,
+   "text": "BOGO free Charburger, MyHabit online/app \u2014 Dec 16-22",
+   "appOnly": true,
+   "ends": "Dec 22",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Popeyes",
+   "chainKey": "popeyes",
+   "text": "12 wings or 12 tenders for $12, Rewards app/web \u2014 thru Dec 21",
+   "appOnly": true,
+   "ends": "Dec 21",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Subway",
+   "chainKey": "subway",
+   "text": "Buy 2 Footlongs, get 1 free, Rewards app/online",
+   "appOnly": true,
+   "ends": "Dec 22",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "El Pollo Loco",
+   "chainKey": "elpollo",
+   "text": "$9 Cheesy Enchilada Double Chicken Bowl, Rewards app/online \u2014 ends today",
+   "appOnly": true,
+   "ends": "Dec 20",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Checkers & Rally's",
+   "chainKey": null,
+   "text": "$1 Classic Wings (5/$5, 10/$10, 20/$20) + under-$2 Cha-Ching menu, Rally's 3009 Calloway",
+   "appOnly": false,
+   "ends": "Limited time",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Dickey's Barbecue Pit",
+   "chainKey": null,
+   "text": "Kids eat free Sundays with $15+ adult purchase, code KIDS85 in-store/online",
+   "appOnly": false,
+   "ends": "Sundays",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Shake Shack",
+   "chainKey": null,
+   "text": "Free ShackBurger, Chicken Shack or chicken bites with $10+ order Sundays, code SHACKSUNDAY",
+   "appOnly": true,
+   "ends": "Dec 27",
+   "scope": "nationwide"
+  },
+  {
+   "chain": "Shake Shack",
+   "chainKey": null,
+   "text": "BOGO free Single ShackBurger, code OURTREAT app/web/kiosk \u2014 Dec 15-21",
+   "appOnly": true,
+   "ends": "Dec 21",
+   "scope": "nationwide"
+  },
+  {
+   "chain": "White Castle",
+   "chainKey": null,
+   "text": "BOGO Cheese Slider, code BOGOCHEESE \u2014 thru Dec 31",
+   "appOnly": true,
+   "ends": "Dec 31",
+   "scope": "nationwide"
+  }
  ]
 }
