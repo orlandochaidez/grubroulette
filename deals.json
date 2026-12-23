@@ -1,116 +1,108 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-23",
  "deals": [
+  {
+   "chain": "Domino's",
+   "chainKey": "dominos",
+   "text": "BOGO free large pizza, code 1253",
+   "appOnly": false,
+   "ends": "Dec 30",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Freddy's",
+   "chainKey": null,
+   "text": "BOGO free pint or quart of frozen custard",
+   "appOnly": true,
+   "ends": "Dec 24",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Krispy Kreme",
+   "chainKey": null,
+   "text": "Free Rudolph doughnut with any purchase",
+   "appOnly": true,
+   "ends": "Dec 23",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Wendy's",
+   "chainKey": "wendys",
+   "text": "Free 6-pc nuggets with $5+ purchase Wednesdays",
+   "appOnly": true,
+   "ends": "Wednesdays",
+   "scope": "bakersfield"
+  },
   {
    "chain": "Dunkin'",
    "chainKey": null,
-   "text": "Free classic donut with any drink purchase, Rewards app \u2014 today only",
+   "text": "Free medium coffee with any purchase (targeted, check app)",
    "appOnly": true,
-   "ends": "Dec 21",
+   "ends": "Dec 23",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Burger King",
+   "chainKey": "burgerking",
+   "text": "$3.98 Whopper Wednesday; today $2 French Toast Sticks / large Hash Browns",
+   "appOnly": true,
+   "ends": "Dec 23",
    "scope": "bakersfield"
   },
   {
    "chain": "Carl's Jr.",
    "chainKey": "carlsjr",
-   "text": "50% off Spicy Chicken Sandwich, My Rewards 12 Days of Crave \u2014 today only",
+   "text": "15% off order today for rewards (check app, some listings say 50%)",
    "appOnly": true,
-   "ends": "Dec 21",
+   "ends": "Dec 23",
    "scope": "bakersfield"
   },
   {
-   "chain": "Popeyes",
-   "chainKey": "popeyes",
-   "text": "12 wings or 12 tenders for $12, Rewards app/web \u2014 last day today",
-   "appOnly": true,
-   "ends": "Dec 21",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Habit Burger & Grill",
+   "chain": "Wienerschnitzel",
    "chainKey": null,
-   "text": "BOGO free Charburger, MyHabit online/app",
-   "appOnly": true,
-   "ends": "Dec 22",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Subway",
-   "chainKey": "subway",
-   "text": "Buy 2 Footlongs, get 1 free, Rewards app/online",
-   "appOnly": true,
-   "ends": "Dec 22",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "KFC",
-   "chainKey": "kfc",
-   "text": "BOGO free Famous Bowl combo (also Mac & Cheese Bowl combo), Rewards app/KFC.com",
-   "appOnly": true,
-   "ends": "Limited time",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Domino's",
-   "chainKey": "dominos",
-   "text": "BOGO free large pizza at menu price, code 1253 carryout/delivery",
+   "text": "4 chili dogs for $4 Wednesdays",
    "appOnly": false,
-   "ends": "Dec 31",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Yoshinoya",
-   "chainKey": null,
-   "text": "$8 large bowl, Rewards app 12 Days of Delight",
-   "appOnly": true,
-   "ends": "Limited time",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "BJ's Restaurant & Brewhouse",
-   "chainKey": null,
-   "text": "Pizza Monday: $19.99 large deep dish or $14.99 large tavern-cut, dine-in",
-   "appOnly": false,
-   "ends": "Mondays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Rock & Wings",
-   "chainKey": null,
-   "text": "95\u00a2 wings all day Mondays, 2180 White Ln + 2858 Niles St Bakersfield",
-   "appOnly": false,
-   "ends": "Mondays",
+   "ends": "Wednesdays",
    "scope": "bakersfield"
   },
   {
    "chain": "Checkers & Rally's",
    "chainKey": null,
-   "text": "$1 Classic Wings (5/$5, 10/$10, 20/$20) + under-$2 Cha-Ching menu, Rally's 3009 Calloway",
+   "text": "$1 Classic Wings (5/$5, 10/$10) + Cha-Ching menu under $2 \u2014 Calloway Rally's",
    "appOnly": false,
    "ends": "Limited time",
    "scope": "bakersfield"
   },
   {
+   "chain": "La Villa Taqueria",
+   "chainKey": null,
+   "text": "$1.25 pastor tacos Wednesdays \u2014 700 Planz Rd",
+   "appOnly": false,
+   "ends": "Wednesdays",
+   "scope": "bakersfield"
+  },
+  {
    "chain": "Shake Shack",
    "chainKey": null,
-   "text": "BOGO free Single ShackBurger, code OURTREAT app/web/kiosk \u2014 last day today",
-   "appOnly": true,
-   "ends": "Dec 21",
-   "scope": "nationwide"
-  },
-  {
-   "chain": "Cicis",
-   "chainKey": null,
-   "text": "$5.99 adult pizza buffet (reg $9.99) Mondays, Rewards in-app offer",
-   "appOnly": true,
-   "ends": "Dec 30",
-   "scope": "nationwide"
-  },
-  {
-   "chain": "White Castle",
-   "chainKey": null,
-   "text": "BOGO Cheese Slider, code BOGOCHEESE",
+   "text": "BOGO free Single ShackBurger, code OURTREAT",
    "appOnly": true,
    "ends": "Dec 31",
+   "scope": "nationwide"
+  },
+  {
+   "chain": "Hardee's",
+   "chainKey": null,
+   "text": "Free Double Cheeseburger with $10+ order",
+   "appOnly": true,
+   "ends": "Dec 23",
+   "scope": "nationwide"
+  },
+  {
+   "chain": "Qdoba",
+   "chainKey": null,
+   "text": "Free queso & chips with full-size entree (full moon)",
+   "appOnly": true,
+   "ends": "Dec 23",
    "scope": "nationwide"
   }
  ]
