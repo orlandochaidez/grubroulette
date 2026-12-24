@@ -1,108 +1,108 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "deals": [
   {
-   "chain": "Domino's",
-   "chainKey": "dominos",
-   "text": "BOGO free large pizza, code 1253",
+   "chain": "Buffalo Wild Wings",
+   "chainKey": null,
+   "text": "BOGO free boneless wings Thursdays (6/10/15 pc)",
    "appOnly": false,
+   "ends": "Thursdays",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "The Coffee Bean & Tea Leaf",
+   "chainKey": null,
+   "text": "Check in Dec 24, get free regular drink to use Dec 26-31 \u2014 4615 Buena Vista Rd",
+   "appOnly": true,
+   "ends": "Dec 24 check-in",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Habit Burger",
+   "chainKey": null,
+   "text": "Free Grilled Chicken Sandwich with $8+ order",
+   "appOnly": true,
+   "ends": "Dec 29",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Church's Texas Chicken",
+   "chainKey": null,
+   "text": "3 free Honey-Butter Biscuits with $10+ purchase",
+   "appOnly": true,
    "ends": "Dec 30",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Wingstop",
+   "chainKey": "wingstop",
+   "text": "30 wings for $30 Thursdays & Sundays",
+   "appOnly": false,
+   "ends": "Jan 3",
    "scope": "bakersfield"
   },
   {
    "chain": "Freddy's",
    "chainKey": null,
-   "text": "BOGO free pint or quart of frozen custard",
+   "text": "BOGO free pint or quart of frozen custard \u2014 last day",
    "appOnly": true,
    "ends": "Dec 24",
    "scope": "bakersfield"
   },
   {
-   "chain": "Krispy Kreme",
-   "chainKey": null,
-   "text": "Free Rudolph doughnut with any purchase",
+   "chain": "Taco Bell",
+   "chainKey": "tacobell",
+   "text": "Free Quesarito challenge: earn with next $5+ in-app order (Venmo checkout)",
    "appOnly": true,
-   "ends": "Dec 23",
+   "ends": "Jan 6",
    "scope": "bakersfield"
   },
   {
-   "chain": "Wendy's",
-   "chainKey": "wendys",
-   "text": "Free 6-pc nuggets with $5+ purchase Wednesdays",
-   "appOnly": true,
-   "ends": "Wednesdays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Dunkin'",
-   "chainKey": null,
-   "text": "Free medium coffee with any purchase (targeted, check app)",
-   "appOnly": true,
-   "ends": "Dec 23",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Burger King",
-   "chainKey": "burgerking",
-   "text": "$3.98 Whopper Wednesday; today $2 French Toast Sticks / large Hash Browns",
-   "appOnly": true,
-   "ends": "Dec 23",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Carl's Jr.",
-   "chainKey": "carlsjr",
-   "text": "15% off order today for rewards (check app, some listings say 50%)",
-   "appOnly": true,
-   "ends": "Dec 23",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Wienerschnitzel",
-   "chainKey": null,
-   "text": "4 chili dogs for $4 Wednesdays",
+   "chain": "Pizza Hut",
+   "chainKey": "pizzahut",
+   "text": "Triple Treat Box $21.99: 2 medium 1-topping pizzas + breadsticks + cinnamon sticks",
    "appOnly": false,
-   "ends": "Wednesdays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Checkers & Rally's",
-   "chainKey": null,
-   "text": "$1 Classic Wings (5/$5, 10/$10) + Cha-Ching menu under $2 \u2014 Calloway Rally's",
-   "appOnly": false,
-   "ends": "Limited time",
+   "ends": "Dec 28",
    "scope": "bakersfield"
   },
   {
    "chain": "La Villa Taqueria",
    "chainKey": null,
-   "text": "$1.25 pastor tacos Wednesdays \u2014 700 Planz Rd",
+   "text": "$4.75 tortas Thursdays \u2014 700 Planz Rd",
    "appOnly": false,
-   "ends": "Wednesdays",
+   "ends": "Thursdays",
    "scope": "bakersfield"
   },
   {
-   "chain": "Shake Shack",
-   "chainKey": null,
-   "text": "BOGO free Single ShackBurger, code OURTREAT",
+   "chain": "Burger King",
+   "chainKey": "burgerking",
+   "text": "2 chocolate chip cookies for $1 today",
    "appOnly": true,
-   "ends": "Dec 31",
+   "ends": "Dec 24",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Tijuana Flats",
+   "chainKey": null,
+   "text": "Free adult entree with any purchase for rewards members",
+   "appOnly": true,
+   "ends": "Dec 27",
    "scope": "nationwide"
   },
   {
-   "chain": "Hardee's",
+   "chain": "Taco Cabana",
    "chainKey": null,
-   "text": "Free Double Cheeseburger with $10+ order",
-   "appOnly": true,
-   "ends": "Dec 23",
+   "text": "$1 select burritos today + $1 Bean & Cheese Pies thru Dec 31",
+   "appOnly": false,
+   "ends": "Dec 24",
    "scope": "nationwide"
   },
   {
-   "chain": "Qdoba",
+   "chain": "Casey's",
    "chainKey": null,
-   "text": "Free queso & chips with full-size entree (full moon)",
+   "text": "40% off any pizza Saturdays, code TOUCHDOWN",
    "appOnly": true,
-   "ends": "Dec 23",
+   "ends": "Jan 2",
    "scope": "nationwide"
   }
  ]
