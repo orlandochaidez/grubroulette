@@ -1,109 +1,18 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "deals": [
-  {
-   "chain": "Buffalo Wild Wings",
-   "chainKey": null,
-   "text": "BOGO free boneless wings Thursdays (6/10/15 pc)",
-   "appOnly": false,
-   "ends": "Thursdays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "The Coffee Bean & Tea Leaf",
-   "chainKey": null,
-   "text": "Check in Dec 24, get free regular drink to use Dec 26-31 \u2014 4615 Buena Vista Rd",
-   "appOnly": true,
-   "ends": "Dec 24 check-in",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Habit Burger",
-   "chainKey": null,
-   "text": "Free Grilled Chicken Sandwich with $8+ order",
-   "appOnly": true,
-   "ends": "Dec 29",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Church's Texas Chicken",
-   "chainKey": null,
-   "text": "3 free Honey-Butter Biscuits with $10+ purchase",
-   "appOnly": true,
-   "ends": "Dec 30",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Wingstop",
-   "chainKey": "wingstop",
-   "text": "30 wings for $30 Thursdays & Sundays",
-   "appOnly": false,
-   "ends": "Jan 3",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Freddy's",
-   "chainKey": null,
-   "text": "BOGO free pint or quart of frozen custard \u2014 last day",
-   "appOnly": true,
-   "ends": "Dec 24",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Taco Bell",
-   "chainKey": "tacobell",
-   "text": "Free Quesarito challenge: earn with next $5+ in-app order (Venmo checkout)",
-   "appOnly": true,
-   "ends": "Jan 6",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Pizza Hut",
-   "chainKey": "pizzahut",
-   "text": "Triple Treat Box $21.99: 2 medium 1-topping pizzas + breadsticks + cinnamon sticks",
-   "appOnly": false,
-   "ends": "Dec 28",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "La Villa Taqueria",
-   "chainKey": null,
-   "text": "$4.75 tortas Thursdays \u2014 700 Planz Rd",
-   "appOnly": false,
-   "ends": "Thursdays",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Burger King",
-   "chainKey": "burgerking",
-   "text": "2 chocolate chip cookies for $1 today",
-   "appOnly": true,
-   "ends": "Dec 24",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Tijuana Flats",
-   "chainKey": null,
-   "text": "Free adult entree with any purchase for rewards members",
-   "appOnly": true,
-   "ends": "Dec 27",
-   "scope": "nationwide"
-  },
-  {
-   "chain": "Taco Cabana",
-   "chainKey": null,
-   "text": "$1 select burritos today + $1 Bean & Cheese Pies thru Dec 31",
-   "appOnly": false,
-   "ends": "Dec 24",
-   "scope": "nationwide"
-  },
-  {
-   "chain": "Casey's",
-   "chainKey": null,
-   "text": "40% off any pizza Saturdays, code TOUCHDOWN",
-   "appOnly": true,
-   "ends": "Jan 2",
-   "scope": "nationwide"
-  }
+  {"chain":"KFC","chainKey":"kfc","text":"BOGO free Famous Bowl Combo for Rewards members","appOnly":true,"ends":"Jan 3","scope":"bakersfield"},
+  {"chain":"Sonic","chainKey":"sonic","text":"BOGO free entree for Rewards members","appOnly":true,"ends":"Dec 27","scope":"bakersfield"},
+  {"chain":"Dave's Hot Chicken","chainKey":null,"text":"Free small Peppermint Oreo Shake with $15+ in-app order","appOnly":true,"ends":"Jan 3","scope":"bakersfield"},
+  {"chain":"Dickey's Barbecue Pit","chainKey":null,"text":"BOGO free Giant Loaded Baked Potato Fridays, code FRIDAY","appOnly":false,"ends":"Fridays","scope":"bakersfield"},
+  {"chain":"Wendy's","chainKey":"wendys","text":"Free any-size fry with $5+ purchase on Frydays","appOnly":false,"ends":"Fridays","scope":"bakersfield"},
+  {"chain":"McDonald's","chainKey":"mcdonalds","text":"Free medium fries with $1+ purchase, 1x/week in app","appOnly":true,"ends":"Dec 31","scope":"bakersfield"},
+  {"chain":"Subway","chainKey":"subway","text":"BOGO 50% off Footlong after 4pm weekdays + all weekend, Rewards","appOnly":true,"ends":"Jan 4","scope":"bakersfield"},
+  {"chain":"Little Caesars","chainKey":"littlecaesars","text":"$6.99 large Cheesy Garlic Pepperoni, Hot-N-Ready 4-8pm","appOnly":false,"ends":"Dec 27","scope":"bakersfield"},
+  {"chain":"Pizza Hut","chainKey":"pizzahut","text":"Triple Treat Box $21.99: 2 medium 1-topping pizzas + breadsticks + cinnamon sticks","appOnly":false,"ends":"Dec 27","scope":"bakersfield"},
+  {"chain":"Checkers & Rally's","chainKey":null,"text":"$4 Meal Deal + Cha-Ching menu items under $2 at Rally's, 3009 Calloway Dr","appOnly":false,"ends":"Limited time","scope":"bakersfield"},
+  {"chain":"Shake Shack","chainKey":null,"text":"BOGO free Single ShackBurger, code OURTREAT","appOnly":true,"ends":"Dec 31","scope":"nationwide"},
+  {"chain":"White Castle","chainKey":null,"text":"BOGO free Cheese Slider, code BOGOCHEESE","appOnly":false,"ends":"Dec 31","scope":"nationwide"},
+  {"chain":"Tijuana Flats","chainKey":null,"text":"Free adult entree with any purchase for rewards members","appOnly":true,"ends":"Dec 27","scope":"nationwide"}
  ]
 }
