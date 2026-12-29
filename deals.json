@@ -1,108 +1,116 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "deals": [
   {
-   "chain": "Popeyes",
-   "chainKey": "popeyes",
-   "text": "Free 6-pc wings with $10+ app/online order Mondays, Rewards",
-   "appOnly": true,
-   "ends": "Jan 4",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Habit Burger",
-   "chainKey": null,
-   "text": "Free Grilled Chicken Sandwich with $8+ order, Rewards",
+   "chain": "Taco Bell",
+   "chainKey": "tacobell",
+   "text": "$1 Crunchwrap Supreme, first 20,000, drops 2pm PT today",
    "appOnly": true,
    "ends": "Dec 29",
    "scope": "bakersfield"
   },
   {
-   "chain": "Del Taco",
-   "chainKey": "deltaco",
-   "text": "Free Del Beef Burrito with $5+ or BOGO Bean & Cheese Burrito, Rewards app",
+   "chain": "Habit Burger",
+   "chainKey": null,
+   "text": "Free Grilled Chicken Sandwich with $8+ order, last day",
    "appOnly": true,
+   "ends": "Dec 29",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Black Angus Steakhouse",
+   "chainKey": null,
+   "text": "Steak & Lobster Trio $20.27 (reg $34.99), rewards",
+   "appOnly": false,
    "ends": "Dec 29",
    "scope": "bakersfield"
   },
   {
    "chain": "Domino's",
    "chainKey": "dominos",
-   "text": "BOGO free large pizza, code 1253 (check your store)",
+   "text": "BOGO free large pizza, code 1253",
    "appOnly": false,
    "ends": "Dec 30",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Papa John's",
+   "chainKey": null,
+   "text": "BOGO $2 Tuesday: buy large/XL, 2nd for $2",
+   "appOnly": true,
+   "ends": "Tuesdays",
    "scope": "bakersfield"
   },
   {
    "chain": "Pizza Hut",
    "chainKey": "pizzahut",
-   "text": "Triple Treat Box $21.99: 2 medium 1-topping pizzas + breadsticks + cinnamon sticks",
+   "text": "$3 Personal Pan Pizza Tuesdays, carryout, limit 4",
    "appOnly": false,
-   "ends": "Dec 28",
+   "ends": "Tuesdays",
    "scope": "bakersfield"
   },
   {
-   "chain": "KFC",
-   "chainKey": "kfc",
-   "text": "BOGO free Famous Bowl Combo for Rewards members",
-   "appOnly": true,
-   "ends": "Jan 3",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Church's Texas Chicken",
-   "chainKey": null,
-   "text": "3 free Honey-Butter Biscuits with $10+ purchase, Real Rewards",
-   "appOnly": true,
-   "ends": "Dec 30",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Checkers & Rally's",
-   "chainKey": null,
-   "text": "Cha-Ching menu items under $2 at Rally's, 3009 Calloway Dr (prices vary)",
+   "chain": "Del Taco",
+   "chainKey": "deltaco",
+   "text": "3 snack tacos for $2.49 Tuesdays",
    "appOnly": false,
-   "ends": "Limited time",
+   "ends": "Tuesdays",
    "scope": "bakersfield"
   },
   {
    "chain": "La Villa Taqueria",
    "chainKey": null,
-   "text": "$5.99 flautas special Mondays \u2014 700 Planz Rd",
+   "text": "$1.25 bistec tacos Tuesdays, 700 Planz Rd",
    "appOnly": false,
-   "ends": "Mondays",
+   "ends": "Tuesdays",
    "scope": "bakersfield"
   },
   {
-   "chain": "McDonald's",
-   "chainKey": "mcdonalds",
-   "text": "Free medium fries with $1+ purchase, 1x/week in app",
-   "appOnly": true,
-   "ends": "Dec 31",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Cicis",
+   "chain": "Buffalo Wild Wings",
    "chainKey": null,
-   "text": "$5.99 adult pizza buffet (reg. $9.99) in app, Rewards, today only",
+   "text": "BOGO free traditional wings Tuesdays, rewards",
+   "appOnly": false,
+   "ends": "Tuesdays",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Sonic",
+   "chainKey": "sonic",
+   "text": "Half-price cheeseburgers Tuesdays after 5pm",
    "appOnly": true,
-   "ends": "Dec 28",
+   "ends": "Tuesdays",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Wendy's",
+   "chainKey": "wendys",
+   "text": "Heads-up tomorrow: $0.01 Jr. Bacon Cheeseburger with purchase, National Bacon Day",
+   "appOnly": true,
+   "ends": "Dec 30",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Taco Cabana",
+   "chainKey": null,
+   "text": "BOGO free Quesabirria Tacos 3-pack, rewards",
+   "appOnly": true,
+   "ends": "Dec 29",
    "scope": "nationwide"
   },
   {
    "chain": "Shake Shack",
    "chainKey": null,
    "text": "BOGO free Single ShackBurger, code OURTREAT",
-   "appOnly": true,
+   "appOnly": false,
    "ends": "Dec 31",
    "scope": "nationwide"
   },
   {
-   "chain": "White Castle",
+   "chain": "Marco's Pizza",
    "chainKey": null,
-   "text": "BOGO free Cheese Slider, code BOGOCHEESE",
+   "text": "BOGO free pizza Tuesdays, code MBOGO",
    "appOnly": false,
-   "ends": "Dec 31",
+   "ends": "Tuesdays",
    "scope": "nationwide"
   }
  ]
