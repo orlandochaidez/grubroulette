@@ -1,109 +1,85 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "deals": [
   {
-   "chain": "Domino's",
-   "chainKey": "dominos",
-   "text": "BOGO free large pizza, code 1253, last day",
-   "appOnly": false,
-   "ends": "Dec 31",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Buffalo Wild Wings",
+   "chain": "Dunkin'",
    "chainKey": null,
-   "text": "BOGO free boneless wings Thursdays, rewards",
+   "text": "Free coffee, code FIRSTCUPOF2027 in app today, redeem by Jan 3, rewards",
    "appOnly": true,
-   "ends": "Thursdays",
+   "ends": "Jan 1",
    "scope": "bakersfield"
   },
   {
    "chain": "Wingstop",
    "chainKey": "wingstop",
-   "text": "30 wings for $30 Thursdays & Sundays",
-   "appOnly": false,
-   "ends": "Jan 3",
+   "text": "10 free boneless wings with $15+ order, code 10FREE, rewards",
+   "appOnly": true,
+   "ends": "Jan 9",
    "scope": "bakersfield"
   },
   {
    "chain": "KFC",
    "chainKey": "kfc",
-   "text": "BOGO free Famous Bowl Combo (thru Jan 3) or Mac & Cheese Bowl Combo (thru Jan 31), rewards",
+   "text": "BOGO free Famous Bowl Combo or Mac & Cheese Bowl Combo, rewards",
    "appOnly": true,
-   "ends": "Jan 3",
+   "ends": "Limited time",
    "scope": "bakersfield"
   },
   {
    "chain": "Sonic",
    "chainKey": "sonic",
-   "text": "BOGO free entrees, rewards",
+   "text": "BOGO free entrees, rewards; $7 Big Deal Meal",
    "appOnly": true,
    "ends": "Jan 3",
    "scope": "bakersfield"
   },
   {
-   "chain": "Baskin-Robbins",
-   "chainKey": null,
-   "text": "31% off all scoops today",
-   "appOnly": true,
-   "ends": "Dec 31",
-   "scope": "bakersfield"
-  },
-  {
    "chain": "Krispy Kreme",
    "chainKey": null,
-   "text": "New Year's Double Dozen $20.27, $0 delivery",
+   "text": "Double Dozen (24 doughnuts) $20.27, last day",
    "appOnly": false,
    "ends": "Jan 1",
    "scope": "bakersfield"
   },
   {
-   "chain": "McDonald's",
-   "chainKey": "mcdonalds",
-   "text": "Free medium fries with $1+ app purchase, weekly",
+   "chain": "7-Eleven",
+   "chainKey": null,
+   "text": "$15 off $30+ 7NOW delivery, code NEWYEAR, today",
    "appOnly": true,
-   "ends": "Dec 31",
+   "ends": "Jan 1",
    "scope": "bakersfield"
   },
   {
-   "chain": "Carl's Jr.",
-   "chainKey": "carlsjr",
-   "text": "$24.99 Famous for Four Bundle: 4 Famous Star burgers + 2 large fries",
+   "chain": "Domino's",
+   "chainKey": "dominos",
+   "text": "$7.99 large 1-topping carryout; Mix & Match 2+ for $6.99 each",
    "appOnly": false,
    "ends": "Limited time",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "Teriyaki Madness",
-   "chainKey": null,
-   "text": "20% off + double points, Mad Rewards",
-   "appOnly": true,
-   "ends": "Jan 1",
-   "scope": "bakersfield"
-  },
-  {
-   "chain": "La Villa Taqueria",
-   "chainKey": null,
-   "text": "$4.75 tortas Thursdays, 700 Planz Rd",
-   "appOnly": false,
-   "ends": "Thursdays",
    "scope": "bakersfield"
   },
   {
    "chain": "Checkers & Rally's",
    "chainKey": null,
-   "text": "Cha-Ching menu under $2 + $1 Classic Wings (5/$5, 10/$10) \u2014 Calloway Rally's",
+   "text": "$1 Classic Wings (5/$5, 10/$10) + Cha-Ching under $2 \u2014 Calloway Rally's",
    "appOnly": false,
    "ends": "Limited time",
    "scope": "bakersfield"
   },
   {
-   "chain": "Shake Shack",
+   "chain": "Camino Real Kitchen & Tequila",
    "chainKey": null,
-   "text": "BOGO free Single ShackBurger, code OURTREAT, last day",
+   "text": "$1 tacos 4-10pm daily, 4501 Stine Rd",
    "appOnly": false,
-   "ends": "Dec 31",
-   "scope": "nationwide"
+   "ends": "Daily",
+   "scope": "bakersfield"
+  },
+  {
+   "chain": "Teriyaki Madness",
+   "chainKey": null,
+   "text": "20% off + double points, Mad Rewards, last day",
+   "appOnly": true,
+   "ends": "Jan 1",
+   "scope": "bakersfield"
   },
   {
    "chain": "White Castle",
